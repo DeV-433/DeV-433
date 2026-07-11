@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:161B22,100:58A6FF&height=150&section=header&text=Devanshu%20Verma&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34" alt="Devanshu Verma" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=F7F0E3&height=175&section=header&text=Devanshu%20Verma&fontSize=46&fontColor=15130F&animation=scaleIn&fontAlignY=52&fontFamily=DM%20Serif%20Display" alt="Devanshu Verma" />
 
 ### AI/ML Builder · Agentic Systems Engineer · Developer-Tools Enthusiast
 
@@ -16,14 +16,6 @@
 </div>
 
 <br />
-
-## ⚡ Focus
-
-<div align="center">
-
-`RAG Systems` &nbsp; `LLM Applications` &nbsp; `Agentic Workflows` &nbsp; `Code Intelligence`
-
-</div>
 
 ## 🧰 Toolbox
 
@@ -43,12 +35,20 @@
 
 </div>
 
+## ⚡ Focus
+
+<div align="center">
+
+`RAG Systems` &nbsp; `LLM Applications` &nbsp; `Agentic Workflows` &nbsp; `Code Intelligence`
+
+</div>
+
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=DeV-433&style=flat-square&color=58A6FF&label=profile+views" alt="Profile views" />
 
 <br /><br />
 
-**Based in Raipur, India** &nbsp;·&nbsp; Open to building interesting things.
+Open to building interesting things.
 
 </div>
