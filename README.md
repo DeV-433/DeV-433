@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=F7F0E3&height=175&section=header&text=Devanshu%20Verma&fontSize=46&fontColor=15130F&animation=scaleIn&fontAlignY=52&fontFamily=DM%20Serif%20Display" alt="Devanshu Verma" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:161B22,100:58A6FF&height=150&section=header&text=Devanshu%20Verma&fontSize=46&fontColor=FFFFFF&animation=scaleIn&fontAlignY=34&fontFamily=DM%20Serif%20Display" alt="Devanshu Verma" />
 
 ### AI/ML Builder · Agentic Systems Engineer · Developer-Tools Enthusiast
 
