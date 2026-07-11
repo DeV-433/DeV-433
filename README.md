@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hey, I'm Devanshu Verma 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:161B22,100:58A6FF&height=150&section=header&text=Devanshu%20Verma&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34" alt="Devanshu Verma" />
 
-### AI/ML Builder · Backend Engineer · Developer-Tools Enthusiast
+### AI/ML Builder · Agentic Systems Engineer · Developer-Tools Enthusiast
 
 <a href="https://github.com/DeV-433"><img src="https://img.shields.io/badge/GitHub-DeV--433-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/devanshu-verma-283b71324/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -11,7 +11,7 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=RAG+systems+%C2%B7+LLMs+%C2%B7+agentic+workflows;Turning+ideas+into+useful+developer+experiences" alt="Profile headline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=RAG+systems+%C2%B7+LLMs+%C2%B7+agentic+workflows;Designing+systems+that+reason%2C+act%2C+and+ship;Turning+ideas+into+useful+developer+experiences" alt="Animated profile headline" />
 
 </div>
 
@@ -43,18 +43,11 @@
 
 </div>
 
-## 📊 GitHub at a glance
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DeV-433&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF" alt="Devanshu's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeV-433&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages" />
+<img src="https://komarev.com/ghpvc/?username=DeV-433&style=flat-square&color=58A6FF&label=profile+views" alt="Profile views" />
 
-</div>
-
-<br />
-
-<div align="center">
+<br /><br />
 
 **Based in Raipur, India** &nbsp;·&nbsp; Open to building interesting things.
 
