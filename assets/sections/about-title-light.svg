@@ -1,12 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="132" height="32" viewBox="0 0 132 32">
 <title>About me</title>
-<defs><filter id="lift" x="-35%" y="-50%" width="170%" height="200%" color-interpolation-filters="sRGB">
-  <feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="blur"/>
-  <feOffset in="blur" dx="-1.5" dy="-2" result="light"/>
-  <feFlood flood-color="#b3e6fa" flood-opacity="0.8"/><feComposite in2="light" operator="in" result="shine"/>
-  <feOffset in="blur" dx="2" dy="3" result="shade"/>
-  <feFlood flood-color="#000711" flood-opacity="0.21"/><feComposite in2="shade" operator="in" result="shadow"/>
-  <feMerge><feMergeNode in="shine"/><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
-</filter></defs>
-<text x="4" y="23" font-family="Arial, sans-serif" font-size="20" font-weight="bold" letter-spacing="-.4" fill="#006d69" filter="url(#lift)">About me</text>
+<text x="4" y="23" font-family="Arial, sans-serif" font-size="20" font-weight="bold" letter-spacing="-.4" fill="#006d69">About me</text>
 </svg>
