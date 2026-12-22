@@ -1,40 +1,36 @@
-<a href="https://devanshuverma.vercel.app/"><img src="./assets/orbit.svg" width="100%" alt="Devanshu Verma · AI for developers · Raipur, India" /></a>
+<a href="https://devanshuverma.vercel.app/"><img src="./assets/orbit.svg?v=2" width="100%" alt="Devanshu Verma · Raipur, India" /></a>
 
-<div>
+<h4>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/sections/about-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="./assets/sections/about-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/about-dark.svg">
-  <img src="./assets/sections/about-light.svg" alt="01 / About me — I’m an AI engineer studying Data Science and Artificial Intelligence at IIIT Naya Raipur. I build tools that help developers find their way around unfamiliar codebases.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/about-title-dark.svg">
+  <img src="./assets/sections/about-title-light.svg" alt="01 / About me">
 </picture>
-</div>
+</h4>
 
-<div>
+I’m an **AI engineer** studying Data Science and Artificial Intelligence at **IIIT Naya Raipur**. I build tools that help developers find their way around unfamiliar codebases.
+
+<h4>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/sections/toolkit-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="./assets/sections/toolkit-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/toolkit-dark.svg">
-  <img src="./assets/sections/toolkit-light.svg" alt="02 / My toolkit">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/toolkit-title-dark.svg">
+  <img src="./assets/sections/toolkit-title-light.svg" alt="02 / My toolkit">
 </picture>
-</div>
+</h4>
 
 <!-- Icons from Simple Icons (https://simpleicons.org), with custom symbols for AWS, ChromaDB, FAISS and Pinecone. -->
 
 <div>
 <picture>
-  <source media="(max-width: 640px), (min-width: 768px) and (max-width: 915px)" srcset="./assets/sections/skills-mobile.svg">
-  <img src="./assets/sections/skills.svg" alt="Models &amp; agents — PyTorch, TensorFlow, LangChain, LangGraph. Search &amp; data — FAISS, ChromaDB, Pinecone, Neo4j, MySQL. Languages — Python, C++, Java. APIs &amp; interfaces — FastAPI, Node.js, React. Tools &amp; platforms — Git, Docker, AWS, Arduino">
+  <source media="(max-width: 540px), (min-width: 768px) and (max-width: 810px)" srcset="./assets/sections/skills-mobile.svg">
+  <img width="100%" src="./assets/sections/skills.svg" alt="Models &amp; agents — PyTorch, TensorFlow, LangChain, LangGraph. Search &amp; data — FAISS, ChromaDB, Pinecone, Neo4j, MySQL. Languages — Python, C++, Java. APIs &amp; interfaces — FastAPI, Node.js, React. Tools &amp; platforms — Git, Docker, AWS, Arduino">
 </picture>
 </div>
 
-<div>
+<h4>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/sections/contact-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="./assets/sections/contact-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/contact-dark.svg">
-  <img src="./assets/sections/contact-light.svg" alt="03 / Get in touch">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/contact-title-dark.svg">
+  <img src="./assets/sections/contact-title-light.svg" alt="03 / Get in touch">
 </picture>
-</div>
+</h4>
 
 <p>
   <a href="https://devanshuverma.vercel.app/"><strong>Portfolio ↗</strong></a> ·

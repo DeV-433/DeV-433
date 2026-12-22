@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" width="1000" height="350" role="img" aria-label="Devanshu Verma · AI for developers · Raipur, India">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" width="1000" height="350" role="img" aria-label="Devanshu Verma · Raipur, India">
 <defs>
 <radialGradient id="sky"><stop stop-color="#288b84"/><stop offset=".52" stop-color="#0e434c"/><stop offset="1" stop-color="#050d16"/></radialGradient>
 <linearGradient id="rim" x2=".4" y2="1"><stop stop-color="#eaffeb"/><stop offset=".28" stop-color="#75e5ca"/><stop offset="1" stop-color="#176979"/></linearGradient>
@@ -165,6 +165,5 @@
 <path transform="translate(3054)" d="M94 0V1118H366V923H380Q415 1020.5 496.5 1076.25Q578 1132 690 1132Q804.5 1132 883.75 1075.75Q963 1019.5 992 923H1004Q1040 1018 1129.0 1075.0Q1218 1132 1340 1132Q1495 1132 1593.0 1033.75Q1691 935.5 1691 751V0H1404V700Q1404 798.5 1351.5 845.75Q1299 893 1222 893Q1132.5 893 1082.25 836.5Q1032 780 1032 690V0H752V709Q752 793 703.0 843.0Q654 893 574 893Q519.5 893 475.5 865.5Q431.5 838 405.75 789.25Q380 740.5 380 675V0Z"/>
 <path transform="translate(4747)" d="M414 -22Q307.5 -22 222.75 16.0Q138 54 89.5 128.5Q41 203 41 313Q41 407 75.5 469.25Q110 531.5 169.75 569.5Q229.5 607.5 305.0 627.25Q380.5 647 463 655Q561 665 621.0 673.5Q681 682 708.5 700.25Q736 718.5 736 755V760Q736 835 690.25 876.5Q644.5 918 559 918Q469 918 416.0 878.75Q363 839.5 345 783L79 812Q104.5 914 170.0 985.5Q235.5 1057 334.5 1094.5Q433.5 1132 559 1132Q645.5 1132 728.0 1111.75Q810.5 1091.5 877.25 1046.75Q944 1002 983.5 929.0Q1023 856 1023 751V0H749V155H741Q715.5 105.5 671.25 65.5Q627 25.5 563.25 1.75Q499.5 -22 414 -22ZM492 182Q566 182 621.25 211.5Q676.5 241 707.25 290.5Q738 340 738 400V525Q724.5 515.5 697.25 507.25Q670 499 636.0 492.5Q602 486 568.75 481.25Q535.5 476.5 510 473Q453 465 409.25 447.0Q365.5 429 340.75 398.25Q316 367.5 316 320Q316 252 365.5 217.0Q415 182 492 182Z"/>
 </g>
-<text x="52" y="267" font-family="sans-serif" font-size="26" font-weight="600" fill="#92f2d8">AI for developers</text>
-<text x="53" y="304" font-family="monospace" font-size="19" fill="#b2d8da">Raipur, India · UTC+5:30</text>
+<text x="53" y="278" font-family="monospace" font-size="19" fill="#b2d8da">Raipur, India · UTC+5:30</text>
 </g></svg>
