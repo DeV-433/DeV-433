@@ -12,7 +12,7 @@
 </picture>
 </h4>
 
-I’m an **AI engineer** studying Data Science and Artificial Intelligence at **IIIT Naya Raipur**. I build tools that help developers find their way around unfamiliar codebases.
+I’m an **AI engineer** studying Data Science and Artificial Intelligence at **IIIT Naya Raipur**. I’m curious about how AI agents make decisions, use tools, and learn from feedback.
 
 <h4>
 <picture>
