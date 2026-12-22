@@ -43,7 +43,7 @@ def render(mobile):
             parts.append(badge(key, x, y + 31*row, step - 6 if mobile else 102))
         y += 34 + (len(keys)-1)//columns*31 + (3 if mobile else 0)
     height = y + (0 if mobile else 2)
-    out = assets / 'sections' / ('skills-mobile.svg' if mobile else 'skills.svg')
+    out = assets / 'profile' / 'sections' / ('skills-mobile.svg' if mobile else 'skills.svg')
     header = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" font-family="monospace" font-size="11.5" fill="#ebfffb">
 <title>AI engineering toolkit</title>
 <defs>
