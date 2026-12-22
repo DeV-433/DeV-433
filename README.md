@@ -1,54 +1,38 @@
-<div align="center">
+<a href="https://devanshuverma.vercel.app/"><img src="./assets/orbit.svg" width="100%" alt="Devanshu Verma · AI engineer · Raipur, India" /></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:161B22,100:58A6FF&height=150&section=header&text=Devanshu%20Verma&fontSize=46&fontColor=FFFFFF&animation=scaleIn&fontAlignY=34&fontFamily=DM%20Serif%20Display" alt="Devanshu Verma" />
+<p align="center">
+  <a href="https://devanshuverma.vercel.app/"><strong>Portfolio ↗</strong></a>　·　
+  <a href="https://devanshuverma.vercel.app/my_resume.pdf">Résumé</a>　·　
+  <a href="https://www.linkedin.com/in/devanshu-verma-283b71324/">LinkedIn</a>　·　
+  <a href="https://x.com/devanshu71">X</a>　·　
+  <a href="mailto:devanshuverma372@gmail.com">Email</a>
+</p>
 
-### AI/ML Builder · Agentic Systems Engineer · Developer-Tools Enthusiast
+## Hey, I’m Devanshu 👋
 
-<a href="https://github.com/DeV-433"><img src="https://img.shields.io/badge/GitHub-DeV--433-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/devanshu-verma-283b71324/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/devanshu71"><img src="https://img.shields.io/badge/X-@devanshu71-000000?style=for-the-badge&logo=x" alt="X" /></a>
-<a href="mailto:devanshuverma372@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+I study Data Science and AI at **IIIT Naya Raipur**. I build tools that help developers find their way around unfamiliar codebases.
 
-<br />
+My favorite kind of problem? You search for `sign in`. The function is called `authenticate()`. I want you to find it on the first try.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=RAG+systems+%C2%B7+LLMs+%C2%B7+agentic+workflows;Designing+systems+that+reason%2C+act%2C+and+ship;Turning+ideas+into+useful+developer+experiences" alt="Animated profile headline" />
+### 01　/　What I’m curious about
 
-</div>
+- **Retrieval**　Can a search follow a function call all the way to the database?
+- **Agents**　When does another tool call actually improve the answer?
+- **Backends**　What can we stream back while the slowest part is still running?
 
-<br />
+### 02　/　On my workbench
 
-## 🧰 Toolbox
+**Code**　 `Python` `C++` `Java` `React` `Node.js`<br>
+**AI & search**　 `PyTorch` `LangGraph` `Neo4j` `FAISS`<br>
+**Infrastructure**　 `FastAPI` `MySQL` `Docker` `AWS`
 
-<div align="center">
+<details>
+<summary><strong>03　/　What happens when I close the ML notebooks?</strong></summary>
 
-<img src="https://skillicons.dev/icons?i=cpp,java,python,react,nodejs,fastapi,mysql,git,docker,aws,pytorch,tensorflow&perline=12" alt="C++, Java, Python, React, Node.js, FastAPI, MySQL, Git, Docker, AWS, PyTorch, TensorFlow" />
+Usually I open another editor. Lately I’ve been tinkering with my Linux desktop and making neon arcade games. Apparently, dodging comets counts as testing.
 
-<br /><br />
+</details>
 
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
-<img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
-<img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" alt="ChromaDB" />
-<img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" alt="Pinecone" />
-<img src="https://img.shields.io/badge/FAISS-009688?style=flat-square" alt="FAISS" />
-<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
+---
 
-</div>
-
-## ⚡ Focus
-
-<div align="center">
-
-`RAG Systems` &nbsp; `LLM Applications` &nbsp; `Agentic Workflows` &nbsp; `Code Intelligence`
-
-</div>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=DeV-433&style=flat-square&color=58A6FF&label=profile+views" alt="Profile views" />
-
-<br /><br />
-
-Open to building interesting things.
-
-</div>
+**Got a search query that stumped your tools?** [Send it my way ↗](mailto:devanshuverma372@gmail.com)
