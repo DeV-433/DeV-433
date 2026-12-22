@@ -1,4 +1,4 @@
-<a href="https://devanshuverma.vercel.app/"><img src="./assets/orbit.svg" width="100%" alt="Devanshu Verma · AI engineer · Raipur, India" /></a>
+<a href="https://devanshuverma.vercel.app/"><img src="./assets/orbit.svg" width="100%" alt="Devanshu Verma · Raipur, India" /></a>
 
 <p align="center">
   <a href="https://devanshuverma.vercel.app/"><strong>Portfolio ↗</strong></a>　·　
@@ -10,29 +10,24 @@
 
 ## Hey, I’m Devanshu 👋
 
-I study Data Science and AI at **IIIT Naya Raipur**. I build tools that help developers find their way around unfamiliar codebases.
+I’m an **AI engineer** studying Data Science and Artificial Intelligence at **IIIT Naya Raipur**. I build LLM applications that help developers navigate unfamiliar codebases.
 
-My favorite kind of problem? You search for `sign in`. The function is called `authenticate()`. I want you to find it on the first try.
+### 01　/　What I build
 
-### 01　/　What I’m curious about
+- **Code intelligence** · Semantic search that connects a query like `sign in` to a function named `authenticate()`.
+- **RAG systems** · Retrieval pipelines that give language models relevant code and documentation to ground their answers.
+- **Agentic workflows** · Agents that follow function calls across files, use tools to check their findings, and stop within a fixed search budget.
+- **Streaming APIs** · Backends that send model responses to the interface as they’re generated.
 
-- **Retrieval**　Can a search follow a function call all the way to the database?
-- **Agents**　When does another tool call actually improve the answer?
-- **Backends**　What can we stream back while the slowest part is still running?
+### 02　/　My toolkit
 
-### 02　/　On my workbench
-
-**Code**　 `Python` `C++` `Java` `React` `Node.js`<br>
-**AI & search**　 `PyTorch` `LangGraph` `Neo4j` `FAISS`<br>
-**Infrastructure**　 `FastAPI` `MySQL` `Docker` `AWS`
-
-<details>
-<summary><strong>03　/　What happens when I close the ML notebooks?</strong></summary>
-
-Usually I open another editor. Lately I’ve been tinkering with my Linux desktop and making neon arcade games. Apparently, dodging comets counts as testing.
-
-</details>
+**Machine learning**　 `PyTorch` `TensorFlow`<br>
+**LLMs & agents**　 `LangChain` `LangGraph`<br>
+**Search & data**　 `FAISS` `ChromaDB` `Pinecone` `Neo4j` `MySQL`<br>
+**Languages**　 `Python` `C++` `Java`<br>
+**APIs & interfaces**　 `FastAPI` `Node.js` `React`<br>
+**Tools & platforms**　 `Git` `Docker` `AWS` `Arduino`
 
 ---
 
-**Got a search query that stumped your tools?** [Send it my way ↗](mailto:devanshuverma372@gmail.com)
+[Let’s talk about AI engineering ↗](mailto:devanshuverma372@gmail.com)
