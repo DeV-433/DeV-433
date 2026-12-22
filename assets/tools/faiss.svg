@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="32" viewBox="0 0 84 32">
+<title>FAISS</title>
+<rect x=".5" y=".5" width="83" height="31" rx="8" fill="#091c26" stroke="#225052"/>
+<g transform="translate(9 7) scale(.75)" color="#75e5ca" fill="#75e5ca"><path stroke="currentColor" stroke-width="1.5" fill="none" d="M4 5L10 14L19 4M10 14L20 19"/><circle cx="4" cy="5" r="2.5"/><circle cx="10" cy="14" r="4"/><circle cx="19" cy="4" r="2.5"/><circle cx="20" cy="19" r="2.5"/></g>
+<text x="34" y="21" fill="#ebfffb" font-family="monospace" font-size="13">FAISS</text>
+</svg>

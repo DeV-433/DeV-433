@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="32" viewBox="0 0 124 32">
+<title>TensorFlow</title>
+<rect x=".5" y=".5" width="123" height="31" rx="8" fill="#091c26" stroke="#225052"/>
+<g transform="translate(9 7) scale(.75)" color="#75e5ca" fill="#75e5ca"><path d="M1.292 5.856L11.54 0v24l-4.095-2.378V7.603l-6.168 3.564.015-5.31zm21.43 5.311l-.014-5.31L12.46 0v24l4.095-2.378V14.87l3.092 1.788-.018-4.618-3.074-1.756V7.603l6.168 3.564z"/></g>
+<text x="34" y="21" fill="#ebfffb" font-family="monospace" font-size="13">TensorFlow</text>
+</svg>

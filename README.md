@@ -21,12 +21,14 @@ I’m an **AI engineer** studying Data Science and Artificial Intelligence at **
 
 ### 02　/　My toolkit
 
-**Machine learning**　 `PyTorch` `TensorFlow`<br>
-**LLMs & agents**　 `LangChain` `LangGraph`<br>
-**Search & data**　 `FAISS` `ChromaDB` `Pinecone` `Neo4j` `MySQL`<br>
-**Languages**　 `Python` `C++` `Java`<br>
-**APIs & interfaces**　 `FastAPI` `Node.js` `React`<br>
-**Tools & platforms**　 `Git` `Docker` `AWS` `Arduino`
+<!-- Icons from Simple Icons (https://simpleicons.org), with custom symbols for AWS, ChromaDB, FAISS and Pinecone. -->
+| Area | Toolkit |
+| :--- | :--- |
+| **Models & agents** | ![PyTorch](./assets/tools/pytorch.svg) ![TensorFlow](./assets/tools/tensorflow.svg) ![LangChain](./assets/tools/langchain.svg) ![LangGraph](./assets/tools/langgraph.svg) |
+| **Search & data** | ![FAISS](./assets/tools/faiss.svg) ![ChromaDB](./assets/tools/chromadb.svg) ![Pinecone](./assets/tools/pinecone.svg) ![Neo4j](./assets/tools/neo4j.svg) ![MySQL](./assets/tools/mysql.svg) |
+| **Languages** | ![Python](./assets/tools/python.svg) ![C++](./assets/tools/cplusplus.svg) ![Java](./assets/tools/openjdk.svg) |
+| **APIs & interfaces** | ![FastAPI](./assets/tools/fastapi.svg) ![Node.js](./assets/tools/nodedotjs.svg) ![React](./assets/tools/react.svg) |
+| **Tools & platforms** | ![Git](./assets/tools/git.svg) ![Docker](./assets/tools/docker.svg) ![AWS](./assets/tools/aws.svg) ![Arduino](./assets/tools/arduino.svg) |
 
 ---
 
