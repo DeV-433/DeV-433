@@ -2,8 +2,16 @@
   <title>Résumé</title>
   <defs>
     <linearGradient id="surface" x2="1" y2="1">
-      <stop stop-color="#102e38"/><stop offset="1" stop-color="#071822"/>
+      <stop stop-color="#203945"/><stop offset="1" stop-color="#101e29"/>
     </linearGradient>
+  <filter id="lift" x="-35%" y="-50%" width="170%" height="200%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="blur"/>
+  <feOffset in="blur" dx="-1.5" dy="-2" result="light"/>
+  <feFlood flood-color="#b3e6fa" flood-opacity="0.13"/><feComposite in2="light" operator="in" result="shine"/>
+  <feOffset in="blur" dx="2" dy="3" result="shade"/>
+  <feFlood flood-color="#000711" flood-opacity="0.75"/><feComposite in2="shade" operator="in" result="shadow"/>
+  <feMerge><feMergeNode in="shine"/><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter><linearGradient id="bevel" x2=".2" y2="1"><stop stop-color="#42606c"/><stop offset="1" stop-color="#03090f"/></linearGradient>
   </defs>
   <style>
     @media (prefers-reduced-motion: no-preference) {
@@ -20,9 +28,9 @@
       23%, 100% { stroke-dashoffset: -112; opacity: 0 }
     }
   </style>
-  <rect x=".5" y="2.5" width="131" height="39" rx="11" fill="url(#surface)" stroke="#306068"/>
-  <path class="edge" d="M11 3H121" stroke="#c5fff1" stroke-width="1.5" stroke-dasharray="38 160" opacity="0"/>
-  <g transform="translate(12 12)" fill="none" stroke="#7fead3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 1.5h8l4.5 4.6v12.4H4z M11.5 2v5H16 M7.5 10.5h5.5 M7.5 14h4"/></g>
+  <rect x="5" y="4" width="122" height="35" rx="12" fill="url(#surface)" stroke="url(#bevel)" stroke-width="1.5" filter="url(#lift)"/>
+  <path class="edge" d="M16 4H116" stroke="#c5fff1" stroke-width="1.5" stroke-dasharray="38 160" opacity="0"/>
+  <g transform="translate(13 11.5)" fill="none" stroke="#7fead3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 1.5h8l4.5 4.6v12.4H4z M11.5 2v5H16 M7.5 10.5h5.5 M7.5 14h4"/></g>
   <text x="40" y="27" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#e8f9fa">Résumé</text>
-  <path class="arrow" d="M107 26l8-8m-7 0h7v7" fill="none" stroke="#7fead3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="arrow" d="M106 26l8-8m-7 0h7v7" fill="none" stroke="#7fead3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
