@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="152" viewBox="0 0 760 152">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="87" viewBox="0 0 760 87">
 <title>01 / About me</title>
-<g fill="#75e5ca">
-<text x="1" y="35" font-family="monospace" font-size="19" letter-spacing="1">01 /</text>
-<text x="69" y="36" font-family="Arial, sans-serif" font-size="26" font-weight="bold" letter-spacing="-.8">About me</text>
+<g transform="translate(0 -6)" fill="#75e5ca">
+<text x="1" y="32" font-family="monospace" font-size="13" letter-spacing="1">01 /</text>
+<text x="48" y="32" font-family="Arial, sans-serif" font-size="17" font-weight="bold" letter-spacing="-.4">About me</text>
 <g fill="none" stroke="#75e5ca">
 <path opacity=".55" d="M250 32 C340 58 406 8 510 19 S693 45 757 17"/>
 <path opacity=".24" d="M250 32 C340 46 406 19 510 26 S693 50 757 17"/>
@@ -12,8 +12,7 @@
 </g>
 <path d="M744 7 Q744 16 753 16 Q744 16 744 25 Q744 16 735 16 Q744 16 744 7"/>
 </g>
-<path d="M10 65V133" stroke="#75e5ca" stroke-width="2" opacity=".55"/>
-<text x="25" y="79" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#cedfe6">I’m an <tspan fill="#75e5ca" font-weight="bold">AI engineer</tspan> studying Data Science and Artificial Intelligence</text>
-<text x="25" y="106" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#cedfe6">at <tspan fill="#75e5ca" font-weight="bold">IIIT Naya Raipur</tspan>. I build tools that help developers find their way</text>
-<text x="25" y="133" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#cedfe6">around unfamiliar codebases.</text>
+<path d="M8 42V72" stroke="#75e5ca" stroke-width="2" opacity=".55"/>
+<text x="20" y="53" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#cedfe6">I’m an <tspan fill="#75e5ca" font-weight="bold">AI engineer</tspan> studying Data Science and Artificial Intelligence at <tspan fill="#75e5ca" font-weight="bold">IIIT Naya Raipur</tspan>.</text>
+<text x="20" y="72" font-family="Arial, sans-serif" font-size="14" fill="#cedfe6">I build tools that help developers find their way around unfamiliar codebases.</text>
 </svg>

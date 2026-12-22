@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="57" viewBox="0 0 360 57">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="40" viewBox="0 0 360 40">
 <title>03 / My toolkit</title>
-<g fill="#006d69">
-<text x="1" y="35" font-family="monospace" font-size="16" letter-spacing="1">03 /</text>
-<text x="55" y="36" font-family="Arial, sans-serif" font-size="22" font-weight="bold" letter-spacing="-.8">My toolkit</text>
+<g transform="translate(0 -6)" fill="#006d69">
+<text x="1" y="32" font-family="monospace" font-size="13" letter-spacing="1">03 /</text>
+<text x="48" y="32" font-family="Arial, sans-serif" font-size="17" font-weight="bold" letter-spacing="-.4">My toolkit</text>
 <g transform="translate(116 0) scale(.32 1)"><g fill="none" stroke="#006d69">
 <path opacity=".55" d="M250 32 C340 58 406 8 510 19 S693 45 757 17"/>
 <path opacity=".24" d="M250 32 C340 46 406 19 510 26 S693 50 757 17"/>

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="433" viewBox="0 0 360 433">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="318" viewBox="0 0 360 318">
 <title>02 / In my orbit</title>
-<g fill="#75e5ca">
-<text x="1" y="35" font-family="monospace" font-size="16" letter-spacing="1">02 /</text>
-<text x="55" y="36" font-family="Arial, sans-serif" font-size="22" font-weight="bold" letter-spacing="-.8">In my orbit</text>
+<g transform="translate(0 -6)" fill="#75e5ca">
+<text x="1" y="32" font-family="monospace" font-size="13" letter-spacing="1">02 /</text>
+<text x="48" y="32" font-family="Arial, sans-serif" font-size="17" font-weight="bold" letter-spacing="-.4">In my orbit</text>
 <g transform="translate(116 0) scale(.32 1)"><g fill="none" stroke="#75e5ca">
 <path opacity=".55" d="M250 32 C340 58 406 8 510 19 S693 45 757 17"/>
 <path opacity=".24" d="M250 32 C340 46 406 19 510 26 S693 50 757 17"/>
@@ -12,23 +12,23 @@
 </g>
 </g><path d="M344 7 Q344 16 353 16 Q344 16 344 25 Q344 16 335 16 Q344 16 344 7"/>
 </g>
-<path d="M11 81v76" stroke="#75e5ca" stroke-opacity=".32" stroke-dasharray="3 4"/>
-<g transform="translate(11 71)" fill="#75e5ca"><circle r="9" opacity=".15"/><circle r="4"/></g>
-<text x="28" y="77" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#75e5ca">Code intelligence</text>
-<text x="28" y="102" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#cedfe6">Search for “sign in” and find</text>
-<text x="28" y="124" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#cedfe6">authenticate() in the codebase.</text>
-<path d="M11 174v76" stroke="#75e5ca" stroke-opacity=".32" stroke-dasharray="3 4"/>
-<g transform="translate(11 164)" fill="#75e5ca"><circle r="9" opacity=".15"/><circle r="4"/></g>
-<text x="28" y="170" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#75e5ca">RAG systems</text>
-<text x="28" y="195" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#cedfe6">Give the model relevant code and</text>
-<text x="28" y="217" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#cedfe6">docs before it answers.</text>
-<path d="M11 267v76" stroke="#75e5ca" stroke-opacity=".32" stroke-dasharray="3 4"/>
-<g transform="translate(11 257)" fill="#75e5ca"><circle r="9" opacity=".15"/><circle r="4"/></g>
-<text x="28" y="263" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#75e5ca">Agentic workflows</text>
-<text x="28" y="288" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#cedfe6">Trace calls across files and check</text>
-<text x="28" y="310" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#cedfe6">each finding within a tool budget.</text>
-<g transform="translate(11 350)" fill="#75e5ca"><circle r="9" opacity=".15"/><circle r="4"/></g>
-<text x="28" y="356" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#75e5ca">Streaming APIs</text>
-<text x="28" y="381" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#cedfe6">Send the first tokens to the UI while</text>
-<text x="28" y="403" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#cedfe6">the model generates the rest.</text>
+<path d="M11 55v54" stroke="#75e5ca" stroke-opacity=".32" stroke-dasharray="3 4"/>
+<g transform="translate(11 47) scale(.76)" fill="#75e5ca"><circle r="9" opacity=".15"/><circle r="4"/></g>
+<text x="28" y="52" font-family="Arial, sans-serif" font-size="14.5" font-weight="700" fill="#75e5ca">Code intelligence</text>
+<text x="28" y="70" font-family="Arial, sans-serif" font-size="13.5" font-weight="400" fill="#cedfe6">Search for “sign in” and find</text>
+<text x="28" y="87" font-family="Arial, sans-serif" font-size="13.5" font-weight="400" fill="#cedfe6">authenticate() in the codebase.</text>
+<path d="M11 123v54" stroke="#75e5ca" stroke-opacity=".32" stroke-dasharray="3 4"/>
+<g transform="translate(11 115) scale(.76)" fill="#75e5ca"><circle r="9" opacity=".15"/><circle r="4"/></g>
+<text x="28" y="120" font-family="Arial, sans-serif" font-size="14.5" font-weight="700" fill="#75e5ca">RAG systems</text>
+<text x="28" y="138" font-family="Arial, sans-serif" font-size="13.5" font-weight="400" fill="#cedfe6">Give the model relevant code and</text>
+<text x="28" y="155" font-family="Arial, sans-serif" font-size="13.5" font-weight="400" fill="#cedfe6">docs before it answers.</text>
+<path d="M11 191v54" stroke="#75e5ca" stroke-opacity=".32" stroke-dasharray="3 4"/>
+<g transform="translate(11 183) scale(.76)" fill="#75e5ca"><circle r="9" opacity=".15"/><circle r="4"/></g>
+<text x="28" y="188" font-family="Arial, sans-serif" font-size="14.5" font-weight="700" fill="#75e5ca">Agentic workflows</text>
+<text x="28" y="206" font-family="Arial, sans-serif" font-size="13.5" font-weight="400" fill="#cedfe6">Trace calls across files and check</text>
+<text x="28" y="223" font-family="Arial, sans-serif" font-size="13.5" font-weight="400" fill="#cedfe6">each finding within a tool budget.</text>
+<g transform="translate(11 251) scale(.76)" fill="#75e5ca"><circle r="9" opacity=".15"/><circle r="4"/></g>
+<text x="28" y="256" font-family="Arial, sans-serif" font-size="14.5" font-weight="700" fill="#75e5ca">Streaming APIs</text>
+<text x="28" y="274" font-family="Arial, sans-serif" font-size="13.5" font-weight="400" fill="#cedfe6">Send the first tokens to the UI while</text>
+<text x="28" y="291" font-family="Arial, sans-serif" font-size="13.5" font-weight="400" fill="#cedfe6">the model generates the rest.</text>
 </svg>

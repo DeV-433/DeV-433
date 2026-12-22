@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="86" viewBox="0 0 760 86">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="57" viewBox="0 0 760 57">
 <title>04 / Get in touch</title>
-<g fill="#006d69">
-<text x="1" y="35" font-family="monospace" font-size="19" letter-spacing="1">04 /</text>
-<text x="69" y="36" font-family="Arial, sans-serif" font-size="26" font-weight="bold" letter-spacing="-.8">Get in touch</text>
+<g transform="translate(0 -6)" fill="#006d69">
+<text x="1" y="32" font-family="monospace" font-size="13" letter-spacing="1">04 /</text>
+<text x="48" y="32" font-family="Arial, sans-serif" font-size="17" font-weight="bold" letter-spacing="-.4">Get in touch</text>
 <g fill="none" stroke="#006d69">
 <path opacity=".55" d="M250 32 C340 58 406 8 510 19 S693 45 757 17"/>
 <path opacity=".24" d="M250 32 C340 46 406 19 510 26 S693 50 757 17"/>
@@ -12,6 +12,7 @@
 </g>
 <path d="M744 7 Q744 16 753 16 Q744 16 744 25 Q744 16 735 16 Q744 16 744 7"/>
 </g>
+<g transform="translate(0 -15) scale(1 .88)">
 <path d="M0 63 Q115 37 252 61 T530 62 T760 64" stroke="#006d69" stroke-opacity=".28" fill="none"/>
 <path d="M0 65 Q115 42 252 63 T530 63 T760 66" stroke="#006d69" stroke-opacity=".28" fill="none"/>
 <path d="M0 67 Q115 47 252 65 T530 64 T760 68" stroke="#006d69" stroke-opacity=".28" fill="none"/>
@@ -20,4 +21,5 @@
 <path d="M0 73 Q115 62 252 71 T530 67 T760 74" stroke="#006d69" stroke-opacity=".28" fill="none"/>
 <path d="M0 75 Q115 67 252 73 T530 68 T760 76" stroke="#006d69" stroke-opacity=".28" fill="none"/>
 <path d="M0 77 Q115 72 252 75 T530 69 T760 78" stroke="#006d69" stroke-opacity=".28" fill="none"/>
+</g>
 </svg>
