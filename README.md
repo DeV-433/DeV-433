@@ -1,10 +1,8 @@
 <a href="https://devanshuverma.vercel.app/"><img src="./assets/orbit.svg?v=2" width="100%" alt="Devanshu Verma · Raipur, India" /></a>
 
 <p align="center">
-  <a href="https://devanshuverma.vercel.app/"><strong>Portfolio ↗</strong></a> ·
-  <a href="https://devanshuverma.vercel.app/my_resume.pdf">Résumé</a> ·
-  <a href="https://x.com/devanshu71">X</a> ·
-  <a href="mailto:devanshuverma372@gmail.com">Email</a>
+  <a href="https://devanshuverma.vercel.app/"><img src="./assets/links/portfolio.svg" alt="Portfolio" width="132" height="44"></a>&nbsp;<a href="https://devanshuverma.vercel.app/my_resume.pdf"><img src="./assets/links/resume.svg" alt="Résumé" width="132" height="44"></a>
+  <a href="https://x.com/devanshu71"><img src="./assets/links/x.svg" alt="X" width="132" height="44"></a>&nbsp;<a href="mailto:devanshuverma372@gmail.com"><img src="./assets/links/email.svg" alt="Email" width="132" height="44"></a>
 </p>
 
 <h4>

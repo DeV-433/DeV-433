@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="44" viewBox="0 0 132 44">
+  <title>Email</title>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#102e38"/><stop offset="1" stop-color="#071822"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .arrow { animation: lift 5s 0.96s ease-in-out infinite }
+      .edge { animation: trace 5s 0.96s ease-in-out infinite }
+    }
+    @keyframes lift {
+      0%, 20%, 100% { transform: translate(0,0) }
+      10% { transform: translate(2px,-2px) }
+    }
+    @keyframes trace {
+      0% { stroke-dashoffset: 40; opacity: 0 }
+      9% { opacity: 1 }
+      23%, 100% { stroke-dashoffset: -112; opacity: 0 }
+    }
+  </style>
+  <rect x=".5" y="2.5" width="131" height="39" rx="11" fill="url(#surface)" stroke="#306068"/>
+  <path class="edge" d="M11 3H121" stroke="#c5fff1" stroke-width="1.5" stroke-dasharray="38 160" opacity="0"/>
+  <g transform="translate(12 12)" fill="none" stroke="#7fead3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="3.5" width="17" height="13" rx="2.5"/><path d="m2.5 5 7.5 6 7.5-6"/></g>
+  <text x="40" y="27" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#e8f9fa">Email</text>
+  <path class="arrow" d="M107 26l8-8m-7 0h7v7" fill="none" stroke="#7fead3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
