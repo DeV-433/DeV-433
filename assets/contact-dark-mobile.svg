@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="86" viewBox="0 0 360 86">
+<title>04 / Get in touch</title>
+<g fill="#75e5ca">
+<text x="1" y="35" font-family="monospace" font-size="16" letter-spacing="1">04 /</text>
+<text x="55" y="36" font-family="Arial, sans-serif" font-size="22" font-weight="bold" letter-spacing="-.8">Get in touch</text>
+<g transform="translate(116 0) scale(.32 1)"><g fill="none" stroke="#75e5ca">
+<path opacity=".55" d="M250 32 C340 58 406 8 510 19 S693 45 757 17"/>
+<path opacity=".24" d="M250 32 C340 46 406 19 510 26 S693 50 757 17"/>
+</g>
+<g transform="translate(678 33) scale(3.125 1) rotate(-24)">
+<circle r="7"/><ellipse rx="14" ry="3.7" fill="none" stroke="#75e5ca" stroke-width="1.6"/>
+</g>
+</g><path d="M344 7 Q344 16 353 16 Q344 16 344 25 Q344 16 335 16 Q344 16 344 7"/>
+</g>
+<path d="M0 63 Q115 37 252 61 T530 62 T760 64" stroke="#75e5ca" stroke-opacity=".28" fill="none"/>
+<path d="M0 65 Q115 42 252 63 T530 63 T760 66" stroke="#75e5ca" stroke-opacity=".28" fill="none"/>
+<path d="M0 67 Q115 47 252 65 T530 64 T760 68" stroke="#75e5ca" stroke-opacity=".28" fill="none"/>
+<path d="M0 69 Q115 52 252 67 T530 65 T760 70" stroke="#75e5ca" stroke-opacity=".28" fill="none"/>
+<path d="M0 71 Q115 57 252 69 T530 66 T760 72" stroke="#75e5ca" stroke-opacity=".28" fill="none"/>
+<path d="M0 73 Q115 62 252 71 T530 67 T760 74" stroke="#75e5ca" stroke-opacity=".28" fill="none"/>
+<path d="M0 75 Q115 67 252 73 T530 68 T760 76" stroke="#75e5ca" stroke-opacity=".28" fill="none"/>
+<path d="M0 77 Q115 72 252 75 T530 69 T760 78" stroke="#75e5ca" stroke-opacity=".28" fill="none"/>
+</svg>

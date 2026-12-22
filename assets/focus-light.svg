@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="56" viewBox="0 0 760 56">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="252" viewBox="0 0 760 252">
 <title>02 / In my orbit</title>
 <g fill="#006d69">
 <text x="1" y="35" font-family="monospace" font-size="19" letter-spacing="1">02 /</text>
@@ -12,4 +12,22 @@
 </g>
 <path d="M744 7 Q744 16 753 16 Q744 16 744 25 Q744 16 735 16 Q744 16 744 7"/>
 </g>
+<path d="M11 81v76" stroke="#006d69" stroke-opacity=".32" stroke-dasharray="3 4"/>
+<g transform="translate(11 71)" fill="#006d69"><circle r="9" opacity=".15"/><circle r="4"/></g>
+<text x="28" y="77" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#006d69">Code intelligence</text>
+<text x="28" y="102" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#283f4b">Search for “sign in” and find</text>
+<text x="28" y="124" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#283f4b">authenticate() in the codebase.</text>
+<path d="M391 81v76" stroke="#006d69" stroke-opacity=".32" stroke-dasharray="3 4"/>
+<g transform="translate(391 71)" fill="#006d69"><circle r="9" opacity=".15"/><circle r="4"/></g>
+<text x="408" y="77" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#006d69">RAG systems</text>
+<text x="408" y="102" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#283f4b">Give the model relevant code and</text>
+<text x="408" y="124" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#283f4b">docs before it answers.</text>
+<g transform="translate(11 164)" fill="#006d69"><circle r="9" opacity=".15"/><circle r="4"/></g>
+<text x="28" y="170" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#006d69">Agentic workflows</text>
+<text x="28" y="195" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#283f4b">Trace calls across files and check</text>
+<text x="28" y="217" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#283f4b">each finding within a tool budget.</text>
+<g transform="translate(391 164)" fill="#006d69"><circle r="9" opacity=".15"/><circle r="4"/></g>
+<text x="408" y="170" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#006d69">Streaming APIs</text>
+<text x="408" y="195" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#283f4b">Send the first tokens to the UI while</text>
+<text x="408" y="217" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#283f4b">the model generates the rest.</text>
 </svg>
