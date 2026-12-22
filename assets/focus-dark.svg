@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="56" viewBox="0 0 760 56">
+<title>02 / In my orbit</title>
+<g fill="#75e5ca">
+<text x="1" y="35" font-family="monospace" font-size="19" letter-spacing="1">02 /</text>
+<text x="69" y="36" font-family="Arial, sans-serif" font-size="26" font-weight="bold" letter-spacing="-.8">In my orbit</text>
+<g fill="none" stroke="#75e5ca">
+<path opacity=".55" d="M250 32 C340 58 406 8 510 19 S693 45 757 17"/>
+<path opacity=".24" d="M250 32 C340 46 406 19 510 26 S693 50 757 17"/>
+</g>
+<g transform="translate(486 18) rotate(-24)">
+<circle r="7"/><ellipse rx="14" ry="3.7" fill="none" stroke="#75e5ca" stroke-width="1.6"/>
+</g>
+<path d="M744 7 Q744 16 753 16 Q744 16 744 25 Q744 16 735 16 Q744 16 744 7"/>
+</g>
+</svg>
